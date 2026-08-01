@@ -1,0 +1,16 @@
+[package]
+name = "rust-web"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+toasty = { version = "0.7", features = ["sqlite"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+topcoat = "0.5"
+
+[dev-dependencies]
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

@@ -1,0 +1,5 @@
+/target
+# SQLite のローカルデータベースは成果物なのでコミットしない。
+*.db
+*.db-shm
+*.db-wal
